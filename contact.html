@@ -433,9 +433,10 @@
     </section>
 
     <!-- Contact Form -->
-    <section id="contact-form" class="section">
+    <section id="contact-form" class="section" style="scroll-margin-top: 6rem">
         <div class="container">
             <h2 class="section-title">Send Us a Message</h2>
+            <p id="quote-guide">For a quote, include the package if known, pages required, key features and target date. Ask which costs are one-off and which recur.</p>
             <form method="POST" id="contactForm">
                 <!-- Web3Forms Access Key -->
                 <input type="hidden" name="access_key" value="b02cdbb3-0f16-4627-8f3e-ddb41c0e5374">
@@ -456,12 +457,27 @@
                 </div>
                 <div class="mb-3">
                     <label for="message" class="form-label">Message *</label>
-                    <textarea class="form-control" id="message" name="message" rows="5" placeholder="Tell us how we can help you" required></textarea>
+                    <textarea class="form-control" aria-describedby="quote-guide" id="message" name="message" rows="5" placeholder="Tell us how we can help you" required></textarea>
                 </div>
                 <button type="submit" class="btn btn-submit">Submit</button>
             </form>
         </div>
     </section>
+
+    <script>
+    // Only use known package names. Preserve any message restored by the browser.
+    const quotePackages = new Map([
+        ['portfolio', 'Basic Portfolio'],
+        ['business', 'Standard Business'],
+        ['redesign', 'Business Redesign'],
+        ['dynamic', 'Dynamic Service']
+    ]);
+    const quotePackage = quotePackages.get(new URLSearchParams(location.search).get('package'));
+    const quoteMessage = document.getElementById('message');
+    if (quotePackage && quoteMessage && !quoteMessage.value) {
+        quoteMessage.value = 'Please quote for the ' + quotePackage + ' Package. My project needs ';
+    }
+    </script>
 
     <!-- Additional Contact Methods -->
     <section id="additional-contact" class="section bg-black text-white">
