@@ -475,7 +475,8 @@
     const quotePackage = quotePackages.get(new URLSearchParams(location.search).get('package'));
     const quoteMessage = document.getElementById('message');
     if (quotePackage && quoteMessage && !quoteMessage.value) {
-        quoteMessage.value = 'Please quote for the ' + quotePackage + ' Package. My project needs ';
+        quoteMessage.value = 'Please send an itemised quote for the ' + quotePackage +
+            ' Package, including page limits, revisions and any ongoing costs.';
     }
     </script>
 
