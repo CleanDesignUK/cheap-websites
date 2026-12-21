@@ -1,297 +1,74 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Affordable Website Designers | Elevate Your Online Presence</title>
-    <meta name="description" content="Welcome to websitedesignercheap.com, your affordable website design company offering low cost website development services. Elevate your online presence today!">
-
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Bootstrap Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
-    
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/styles.css">
-    
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
-    
-    <!-- Additional Animation Styles -->
-    <style>
-        /* Fade-in Animation */
-        .fade-in {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 1.5s ease-out, transform 1.5s ease-out;
-        }
-
-        .fade-in.appear {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Section Title Animation */
-        .section-title {
-            opacity: 0;
-            transform: translateY(-20px);
-            transition: opacity 1.5s ease-out, transform 1.5s ease-out;
-        }
-
-        .section-title.appear {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Hero Section Animations */
-        .hero-content {
-            opacity: 0;
-            transform: scale(0.95);
-            transition: opacity 1.5s ease-out, transform 1.5s ease-out;
-        }
-
-        .hero-content.appear {
-            opacity: 1;
-            transform: scale(1);
-        }
-
-        /* Responsive Video Handling */
-        @media (max-width: 500px) {
-            .hero-video-large {
-                display: none;
-            }
-            .hero-video-small {
-                display: block;
-            }
-        }
-
-        @media (min-width: 501px) {
-            .hero-video-small {
-                display: none;
-            }
-            .hero-video-large {
-                display: block;
-            }
-        }
-    </style>
-    <link rel="icon" href="about-us-image (2).jpg" type="image/jpeg">
-    <link rel="canonical" href="https://websitedesignercheap.com/">
-
-</head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-8H4XXWVZPZ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-8H4XXWVZPZ');
-</script>
-<body>
-
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="index.html" title="Visit Homepage of WebsiteDesignerCheap.com">WebsiteDesignerCheap.com</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
-                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <i class="bi bi-list"></i>
-            </button>
-            <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
-                <ul class="navbar-nav mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="index.html" title="Go to Home Page">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="services.html" title="Explore Our Web Design Services">Services</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="sales.html" title="Check Out Our Current Sales and Offers">Sales</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html" title="Contact Our Team for a Free Quote">Contact</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home-hero" class="hero d-flex align-items-center justify-content-center text-center position-relative">
-        <div class="hero-overlay"></div>
-        <!-- Responsive Videos -->
-        <video class="hero-video-large" autoplay muted loop playsinline style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:-1;">
-            <source src="https://res.cloudinary.com/dhmzfiur4/video/upload/v1735631434/hero-home-video_1_1_f8kqyg.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-        </video>
-        <video class="hero-video-small" autoplay muted loop playsinline style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:-1; display:none;">
-            <source src="https://res.cloudinary.com/dhmzfiur4/video/upload/v1735631434/hero-home-small_1_1_emm2um.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-        </video>
-        <div class="container position-relative hero-content fade-in">
-            <h1 class="mb-4">Affordable Website Designers at Your Service</h1>
-            <p class="mb-4">Experience top-tier web design without breaking the bank. Our affordable website designers are dedicated to delivering stunning, functional websites tailored to your business needs.</p>
-            <a href="contact.html" class="btn btn-glow" title="Request a Free Quote Today">Get a Free Quote</a>
-        </div>
-    </section>
-
-    <!-- About Us Section -->
-    <section id="about" class="section about-us bg-black text-white">
-        <div class="container">
-            <h2 class="section-title text-center fade-in">Why Choose Us?</h2>
-            <div class="row align-items-center mt-4">
-                <div class="col-md-6">
-                    <img src="about-us-image (2).jpg" alt="Creative team collaborating on a web design project" class="img-fluid rounded fade-in">
-                </div>
-                <div class="col-md-6">
-                    <p>At <strong>WebsiteDesignerCheap.com</strong>, we believe that every business deserves a professional online presence. Our team of experienced designers and developers work closely with you to create a website that not only looks great but also drives results.</p>
-                    <ul class="list-unstyled">
-                        <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i> Low Cost Website Design Company</li>
-                        <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i> Affordable Web Design Company</li>
-                        <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i> Cheap Website Designers</li>
-                        <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i> Affordable Website Design Packages</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Overview -->
-    <section id="services-overview" class="section">
-        <div class="container">
-            <h2 class="section-title text-center fade-in">Our Web Design Services</h2>
-            <div class="row d-flex justify-content-center align-items-center mt-4">
-                <!-- Service Card 1: SEO Optimization -->
-                <div class="col-md-5 col-lg-3 mb-4">
-                    <div class="d-flex justify-content-center align-items-center">
-                    <div class="card-custom">
-                        <img src="https://res.cloudinary.com/dhmzfiur4/image/upload/v1735634076/Websites_Gallery_zswyjb.jpg" alt="SEO Optimization strategy for higher search rankings" class="img-fluid">
-                        <div class="card-body">
-                            <i class="bi bi-graph-up-arrow glow-icon"></i>
-                            <h5>SEO Optimization</h5>
-                            <p>Boost your website's visibility and attract more organic traffic with our expert SEO strategies.</p>
-                        </div>
-                    </div>
-                </div>
-                </div>
-                <!-- Service Card 2: Custom Website Design -->
-                <div class="col-md-5 col-lg-3 mb-4">
-                    <div class="d-flex justify-content-center align-items-center">
-                    <div class="card-custom">
-                        <img src="https://res.cloudinary.com/dhmzfiur4/image/upload/v1735631206/20_wgayx0.png" alt="Unique custom website design tailored to your brand" class="img-fluid">
-                        <div class="card-body">
-                            <i class="bi bi-palette-fill glow-icon"></i>
-                            <h5>Custom Website Design</h5>
-                            <p>Stand out with a bespoke website design that perfectly aligns with your brand's identity.</p>
-                        </div>
-                    </div>
-                    </div> 
-                </div>
-                <!-- Service Card 3: E-commerce Solutions -->
-                <div class="col-md-5 col-lg-3 mb-4">
-                    <div class="d-flex justify-content-center align-items-center">
-                    <div class="card-custom">
-                        <img src="https://res.cloudinary.com/dhmzfiur4/image/upload/v1735631206/bali_adventure-professional-web-designer-north-wales-bangor_w5lbne.jpg" alt="Robust e-commerce solutions for online businesses" class="img-fluid">
-                        <div class="card-body">
-                            <i class="bi bi-cart-fill glow-icon"></i>
-                            <h5>E-commerce Solutions</h5>
-                            <p>Create secure and scalable online stores that drive sales and enhance user experience.</p>
-                        </div>
-                    </div>
-                    </div>
-                </div>
-                <!-- Service Card 4: Website Redesign -->
-                <div class="col-md-5 col-lg-3 mb-4">
-                    <div class="d-flex justify-content-center align-items-center">
-                    <div class="card-custom">
-                        <img src="https://res.cloudinary.com/dhmzfiur4/image/upload/v1735631206/born-free-limerence-coaching-web-design-by-web-designer-north-wales-bangor_1_eternm.png" alt="Professional website redesign services" class="img-fluid">
-                        <div class="card-body">
-                            <i class="bi bi-arrow-counterclockwise glow-icon"></i>
-                            <h5>Website Redesign</h5>
-                            <p>Revitalize your existing website with a fresh, modern design that improves performance.</p>
-                        </div>
-                    </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials -->
-    <section id="testimonials" class="section testimonials bg-black text-white">
-        <div id="shapo-widget-98b51f711d16133babfa"></div>
-        <script id="shapo-embed-js" type="text/javascript" src="https://cdn.shapo.io/js/embed.js" defer></script>
-    </section>
-
-    <!-- Call to Action -->
-    <section id="cta" class="section cta">
-        <div class="container">
-            <h2 class="section-title fade-in">Ready to Elevate Your Online Presence?</h2>
-            <p class="mt-3">Contact our affordable website designers today and take the first step towards a stunning, low-cost website.</p>
-            <a href="contact.html" class="btn btn-glow mt-4" title="Request Your Free Quote Now">Get a Free Quote</a>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer bg-black text-white">
-        <div class="container">
-            <div class="social-icons mb-3">
-                <a href="https://www.facebook.com/CleanDesignUK" aria-label="Follow us on Facebook" title="Follow WebsiteDesignerCheap on Facebook"><i class="bi bi-facebook"></i></a>
-                <a href="https://www.youtube.com/@CleanDesignUK" aria-label="Subscribe to our YouTube Channel" title="Subscribe to WebsiteDesignerCheap's YouTube Channel"><i class="bi bi-youtube"></i></a>
-                <a href="http://linkedin.com/in/jesseross001" aria-label="Connect with us on LinkedIn" title="Connect with WebsiteDesignerCheap on LinkedIn"><i class="bi bi-linkedin"></i></a>
-                <a href="https://www.instagram.com/cleandesign_uk" aria-label="Follow us on Instagram" title="Follow WebsiteDesignerCheap on Instagram"><i class="bi bi-instagram"></i></a>
-            </div>
-            <p>CLEAN DESIGN UK NOVA C.I.C. &copy; 2024. Delivering affordable web design and development solutions.</p>
-            <p>
-                <a href="https://cleandesignuk.com/"> Website Design By Clean Design UK partner company </a>
-            </p>
-        </div>
-    </footer>
-
-    <!-- Bootstrap JS and dependencies -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    
-    <!-- Custom JS -->
-    <script src="js/scripts.js"></script>
-
-    <!-- Animation Trigger Script -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const faders = document.querySelectorAll('.fade-in');
-            const sectionTitles = document.querySelectorAll('.section-title');
-            const heroContent = document.querySelector('.hero-content');
-
-            // Intersection Observer Options
-            const appearOptions = {
-                threshold: 0.1,
-                rootMargin: "0px 0px -50px 0px"
-            };
-
-            // Callback for Observer
-            const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
-                entries.forEach(entry => {
-                    if (!entry.isIntersecting) return;
-                    entry.target.classList.add('appear');
-                    appearOnScroll.unobserve(entry.target);
-                });
-            }, appearOptions);
-
-            // Observe fade-in elements
-            faders.forEach(fader => {
-                appearOnScroll.observe(fader);
-            });
-
-            // Observe section titles
-            sectionTitles.forEach(title => {
-                appearOnScroll.observe(title);
-            });
-
-            // Observe hero content
-            if (heroContent) {
-                appearOnScroll.observe(heroContent);
-            }
-        });
-    </script>
-</body>
-</html>
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Affordable Web Design for Small Businesses | From $150</title>
+<meta name="description" content="Compare affordable website design packages for small businesses. Portfolio sites from $150, business sites from $250 and free quotes from our North Wales team."><link rel="canonical" href="https://websitedesignercheap.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="websitedesignercheap.com"><meta property="og:url" content="https://websitedesignercheap.com/">
+<meta property="og:title" content="Affordable Web Design for Small Businesses | From $150"><meta property="og:description" content="Compare affordable website design packages for small businesses. Portfolio sites from $150, business sites from $250 and free quotes from our North Wales team."><meta property="og:image" content="https://websitedesignercheap.com/assets/woodland.webp">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/DMSans_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="css/studio.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://websitedesignercheap.com/#studio",
+      "name": "websitedesignercheap.com",
+      "url": "https://websitedesignercheap.com/",
+      "email": "cleandesign.uk@gmail.com",
+      "telephone": "+447367292269"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Affordable Web Design for Small Businesses | From $150",
+      "url": "https://websitedesignercheap.com/",
+      "description": "Compare affordable website design packages for small businesses. Portfolio sites from $150, business sites from $250 and free quotes from our North Wales team.",
+      "publisher": {
+        "@id": "https://websitedesignercheap.com/#studio"
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Small business web design",
+      "provider": {
+        "@id": "https://websitedesignercheap.com/#studio"
+      },
+      "url": "https://websitedesignercheap.com/services.html",
+      "serviceType": [
+        "Website design",
+        "Website redesign",
+        "E-commerce",
+        "Search engine optimisation"
+      ]
+    }
+  ]
+}</script>
+<script src="js/studio.js" defer></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="/" aria-label="websitedesignercheap.com home"><img src="icon.svg" width="43" height="36" alt=""><span>WebsiteDesignerCheap<span class="com">.com</span></span></a>
+<nav aria-label="Main navigation" id="site-nav"><a href="/" aria-current="page">Home</a><a href="services.html">Services</a><a href="sales.html">Pricing</a><a href="services.html#process">How it works</a><a href="/#faq">FAQs</a></nav>
+<a href="contact.html" class="btn dark small">Get a free quote<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+<button class="menu" aria-controls="site-nav" aria-expanded="false" aria-label="Menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 16h18"/></svg></button>
+</div></header><main id="main"><section class="wrap hero" id="home-hero"><div class="pitch"><p class="eyebrow">Affordable web design · North Wales, UK</p>
+<h1>A great website.<br><em>A fair price.<svg viewBox="0 0 400 24" aria-hidden="true"><path d="M4 19 Q175 -5 395 13 Q206 7 14 23Z"/></svg></em></h1>
+<p class="lead">Mobile-friendly websites for small businesses across the UK. Portfolios from <strong>$150</strong> and business websites from <strong>$250</strong>.</p>
+<div class="actions"><a href="sales.html" class="btn ">View packages<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a href="contact.html" class="btn outline">Get a free quote<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+</div><figure class="showcase" aria-label="Illustrative web designs">
+<div class="board"><svg class="orbit" viewBox="0 0 600 480" aria-hidden="true"><g transform="rotate(-31 300 240)" stroke="white" fill="none"><ellipse cx="300" cy="240" rx="420" ry="152"/><ellipse cx="300" cy="240" rx="420" ry="174"/><ellipse cx="300" cy="240" rx="420" ry="196"/></g></svg>
+<div class="concept woodland" aria-hidden="true" ><div class="desk"><div class="browserbar"><i></i><i></i><i></i><b></b></div><div class="scene"><img src="assets/woodland.webp" alt="" fetchpriority="high"><div class="sample-nav"><b>Haven<small>CABINS</small></b><span>About &nbsp; &nbsp; Gallery &nbsp; &nbsp; Contact</span><i>☰</i></div><div class="mini"><strong>A slower<br>kind of stay.</strong><span>Explore cabins ↗</span></div></div></div><div class="mobile"><div class="scene"><img src="assets/woodland.webp" alt="" loading="lazy"><div class="sample-nav"><b>Haven<small>CABINS</small></b><span>About &nbsp; &nbsp; Gallery &nbsp; &nbsp; Contact</span><i>☰</i></div><div class="mini"><strong>A slower<br>kind of stay.</strong><span>Explore cabins ↗</span></div></div></div></div><div class="concept coffee" aria-hidden="true" hidden><div class="desk"><div class="browserbar"><i></i><i></i><i></i><b></b></div><div class="scene"><img src="assets/coffee.webp" alt="" loading="lazy"><div class="sample-nav"><b>MELLOW<small>COFFEE</small></b><span>About &nbsp; &nbsp; Gallery &nbsp; &nbsp; Contact</span><i>☰</i></div><div class="mini"><strong>Cold brew.<br>Bold flavour.</strong><span>See the menu ↗</span></div></div></div><div class="mobile"><div class="scene"><img src="assets/coffee.webp" alt="" loading="lazy"><div class="sample-nav"><b>MELLOW<small>COFFEE</small></b><span>About &nbsp; &nbsp; Gallery &nbsp; &nbsp; Contact</span><i>☰</i></div><div class="mini"><strong>Cold brew.<br>Bold flavour.</strong><span>See the menu ↗</span></div></div></div></div><div class="concept garden" aria-hidden="true" hidden><div class="desk"><div class="browserbar"><i></i><i></i><i></i><b></b></div><div class="scene"><img src="assets/garden.webp" alt="" loading="lazy"><div class="sample-nav"><b>Fern & Field<small>LANDSCAPES</small></b><span>About &nbsp; &nbsp; Gallery &nbsp; &nbsp; Contact</span><i>☰</i></div><div class="mini"><strong>A garden<br>to live in.</strong><span>View gardens ↗</span></div></div></div><div class="mobile"><div class="scene"><img src="assets/garden.webp" alt="" loading="lazy"><div class="sample-nav"><b>Fern & Field<small>LANDSCAPES</small></b><span>About &nbsp; &nbsp; Gallery &nbsp; &nbsp; Contact</span><i>☰</i></div><div class="mini"><strong>A garden<br>to live in.</strong><span>View gardens ↗</span></div></div></div></div>
+<svg class="pointer" viewBox="0 0 58 58" aria-hidden="true"><path d="M6 4l8 44 10-12 12 16 9-7-12-16 16-4Z" fill="#304afd" stroke="white" stroke-width="3" stroke-linejoin="round"/></svg>
+</div><figcaption><span aria-live="polite" id="sample-title">Design concept 01 / Cabin stays</span><div><button data-step="-1" aria-label="Previous design concept"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H4m7-7-7 7 7 7"/></svg></button><button data-step="1" aria-label="Next design concept"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div></figcaption></figure></section>
+<section class="services band" id="services-overview"><div class="wrap"><div class="sectionhead"><div><p class="eyebrow">Our services</p><h2>What do you <em>need?</em></h2></div><a class="line" href="services.html">Explore all services <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div><div class="tiles"><a class="tilecard" href="services.html#business"><div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16q2 0 2 2v12q0 2-2 2H4q-2 0-2-2V6q0-2 2-2ZM2 9h20M6 6.5h.3M9 6.5h.3M8 9v11"/></svg><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></div><h3>Small business websites</h3><p>Help customers find the right service and get in touch.</p></a><a class="tilecard" href="services.html#redesign"><div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11a9 9 0 0 0-15-6L3 8m0-6v6h6M3 13a9 9 0 0 0 15 6l3-3m0 6v-6h-6"/></svg><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></div><h3>Website redesign</h3><p>Keep what works and make the rest easier to use.</p></a><a class="tilecard" href="services.html#shop"><div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l1 13H3L4 8Zm4 2V7a4 4 0 1 1 8 0v3"/></svg><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></div><h3>Online shops</h3><p>Let customers browse products and check out on mobile.</p></a><a class="tilecard" href="services.html#seo"><div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 10a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0Zm-2 5.5 6 6M6.8 11.5l2.5-3 2 2 2.6-3.2"/></svg><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></div><h3>Search optimisation</h3><p>Help people find the services you offer in their area.</p></a></div></div></section>
+<section class="wrap band" id="about"><div class="sectionhead"><div><p class="eyebrow">Website packages</p><h2>Start with <em>your budget.</em></h2></div><a class="line" href="sales.html">Compare packages <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div><div class="packages"><article class="package" id="portfolio"><span class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3V3Zm11 0h7v7h-7V3ZM3 14h7v7H3v-7Zm11 0h7v7h-7v-7Z"/></svg></span><h3>Basic Portfolio</h3><p>For freelancers, artists and makers who want a place to showcase their best work.</p>
+<div class="cost"><strong>$150</strong> <s aria-label="Previous price $300">$300</s></div>
+<a class="line" href="contact.html?package=portfolio#contact-form" aria-label="Get a quote for Basic Portfolio">Get a quote <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></article><article class="package" id="redesign"><span class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11a9 9 0 0 0-15-6L3 8m0-6v6h6M3 13a9 9 0 0 0 15 6l3-3m0 6v-6h-6"/></svg></span><h3>Business Redesign</h3><p>For businesses that want to keep their domain and improve an existing website.</p>
+<div class="cost"><strong>$190</strong> <s aria-label="Previous price $380">$380</s></div>
+<a class="line" href="contact.html?package=redesign#contact-form" aria-label="Get a quote for Business Redesign">Get a quote <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></article><article class="package" id="business"><span class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V9q0-2 2-2Zm4 0V3h8v4M2 12q10 4 20 0m-10 1v3"/></svg></span><h3>Standard Business</h3><p>For small businesses that need to explain their services and attract new customers.</p>
+<div class="cost"><strong>$250</strong> <s aria-label="Previous price $500">$500</s></div>
+<a class="line" href="contact.html?package=business#contact-form" aria-label="Get a quote for Standard Business">Get a quote <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></article><article class="package" id="dynamic"><span class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h8l-1 8 11-13h-9Z"/></svg></span><h3>Dynamic Service</h3><p>For businesses that need extra functionality or connections to other systems.</p>
+<div class="cost"><strong>$675</strong> <s aria-label="Previous price $1,150">$1,150</s></div>
+<a class="line" href="contact.html?package=dynamic#contact-form" aria-label="Get a quote for Dynamic Service">Get a quote <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></article></div><p class="note">Prices shown in dollars. Please confirm the currency, page count, hosting and ongoing costs with us before you order.</p></section>
+<section class="wrap band split" id="faq"><div><p class="eyebrow">FAQs</p><h2>Before you<br><em>get started.</em></h2></div><div class="questions"><details><summary>How much does a small business website cost?</summary><p>The Basic Portfolio is listed at $150, the Business Redesign at $190 and the Standard Business website at $250. The Dynamic Service package is $675. A shop or a booking integration needs a more detailed brief. <a href="sales.html">Compare all four options</a>.</p></details><details><summary>Are hosting and a domain included?</summary><p>These costs depend on your current setup. Tell us if you already have a domain or hosting. Ask for registration, renewals, email and maintenance to be listed separately in your quote.</p></details><details><summary>Can you redesign my site without losing my best pages?</summary><p>Share the addresses of the pages you rely on. We can plan which URLs to keep and where redirects are needed. Rankings can change after a redesign, so keep a record of search performance before launch.</p></details><details><summary>What do I need before I ask for a quote?</summary><p>A short description of your business, the pages you have in mind and what a visitor should do next. If you already have a logo, photos or copy, mention those too.</p></details><details><summary>How long will my website take?</summary><p>That depends on how many pages you need, how much content is ready and which features need testing. Include any launch date in your enquiry so we can check the timetable with you.</p></details></div></section></main><section class="invitation"><div class="wrap"><div><p class="eyebrow">Your project</p><h2>What do you have <em>in mind?</em></h2></div><a href="contact.html" class="btn light">Get a free quote<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div></section><footer><div class="wrap"><div class="foot-top"><a class="brand" href="/" aria-label="websitedesignercheap.com home"><img src="icon.svg" width="43" height="36" alt=""><span>WebsiteDesignerCheap<span class="com">.com</span></span></a>
+<nav aria-label="Footer"><a href="services.html">Services</a><a href="sales.html">Packages &amp; prices</a><a href="contact.html">Contact</a><a href="/#faq">FAQs</a></nav></div>
+<div class="foot-low"><span>© 2026 Clean Design UK Nova C.I.C.</span><a href="mailto:cleandesign.uk@gmail.com">cleandesign.uk@gmail.com</a><a href="tel:+447367292269">+44 7367 292269</a><button type="button" id="settings">Cookie choices</button></div></div></footer>
+<aside id="choices" aria-label="Cookie choices" hidden><div class="wrap"><span>May we use Google Analytics and conversion cookies to see how visitors use this site?</span><div><button id="decline">Decline</button><button id="accept">Allow</button></div></div></aside></body></html>

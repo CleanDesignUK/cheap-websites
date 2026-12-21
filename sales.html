@@ -1,444 +1,64 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Special Offers | Affordable Website Designers</title>
-    <meta name="description" content="Take advantage of exclusive sales packages from websitedesignercheap.com. Affordable website design solutions at unbeatable prices. Upgrade your online presence today!">
-    
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Bootstrap Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
-    
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/styles.css">
-    
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
-    
-    <!-- Additional Styles for Animations, Glass Morphism, and Price Banners -->
-    <style>
-        /* Glass Morphism Effect for Cards */
-        .glass-card {
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 20px;
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            height: 100%;
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-start;
-            overflow: hidden;
-        }
-
-        .glass-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
-        }
-
-        /* Price Banner */
-        .price-banner {
-            margin-top: 10px;
-        }
-
-        .price-banner .original-price {
-            text-decoration: line-through;
-            color: #ff4d4d;
-            margin-right: 10px;
-            font-size: 1rem;
-        }
-
-        .price-banner .new-price {
-            background-color: #1DB954;
-            color: #ffffff;
-            padding: 5px 10px;
-            border-radius: 10px;
-            font-weight: bold;
-            font-size: 1rem;
-        }
-
-        /* Select Package Button Visibility */
-        .btn-outline-glow {
-            display: inline-block;
-            padding: 0.5rem 1rem;
-            border: 2px solid #1DB954;
-            border-radius: 25px;
-            color: #1DB954;
-            background-color: transparent;
-            transition: background-color 0.3s ease, color 0.3s ease;
-            text-decoration: none;
-        }
-
-        .btn-outline-glow:hover {
-            background-color: #1DB954;
-            color: #ffffff;
-            text-decoration: none;
-        }
-
-        /* Fade-in Animation */
-        .fade-in {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 1.5s ease-out, transform 1.5s ease-out;
-        }
-
-        .fade-in.appear {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Responsive Video Handling */
-        @media (max-width: 500px) {
-            .hero-video-large {
-                display: none;
-            }
-            .hero-video-small {
-                display: block;
-            }
-        }
-
-        @media (min-width: 501px) {
-            .hero-video-small {
-                display: none;
-            }
-            .hero-video-large {
-                display: block;
-            }
-        }
-
-        /* Why Choose Our Sales Packages - Benefit Cards with Images on Top */
-        .benefit-card {
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 20px;
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            height: 100%;
-            color: #ffffff;
-            position: relative;
-        }
-
-        .benefit-card img.benefit-image {
-            width: 100%;
-            height: 350px;
-            object-fit: cover;
-            border-top-left-radius: 20px;
-            border-top-right-radius: 20px;
-        }
-
-        .benefit-content {
-            padding: 1.5rem;
-            text-align: center;
-            flex-grow: 1;
-        }
-
-        /* Ensure images and content stack properly */
-        .benefit-card .benefit-content h5 {
-            margin-top: 1rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .benefit-card .benefit-content p {
-            margin-bottom: 0;
-        }
-
-        /* Adjust testimonial cards if needed */
-        .testimonial-card-wrapper {
-            height: 100%;
-        }
-
-        .testimonial-card {
-            height: 100%;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-    </style>
-    <link rel="icon" href="about-us-image (2).jpg" type="image/jpeg">
-    <link rel="canonical" href="https://websitedesignercheap.com/sales.html">
-
-</head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-8H4XXWVZPZ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-8H4XXWVZPZ');
-</script>
-<body>
-
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="index.html" title="Visit Homepage of websitedesignercheap.com">websitedesignercheap.com</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
-                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <i class="bi bi-list"></i>
-            </button>
-            <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
-                <ul class="navbar-nav mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html" title="Go to Home Page">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="services.html" title="Explore Our Web Design Services">Services</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="sales.html" title="Check Out Our Current Sales and Offers">Sales</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html" title="Contact Our Team for a Free Quote">Contact</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="sales-hero" class="hero d-flex align-items-center justify-content-center text-center position-relative" style="height: 100vh;">
-        <div class="hero-overlay"></div>
-        <!-- Responsive Videos -->
-        <video class="hero-video-large" autoplay muted loop playsinline style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:-1;">
-            <source src="https://res.cloudinary.com/dhmzfiur4/video/upload/v1735631434/hero-home-video_1_1_f8kqyg.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-        </video>
-        <video class="hero-video-small" autoplay muted loop playsinline style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:-1; display:none;">
-            <source src="https://res.cloudinary.com/dhmzfiur4/video/upload/v1735631434/hero-home-small_1_1_emm2um.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-        </video>
-        <div class="container position-relative fade-in">
-            <h1 class="text-white mb-4">Exclusive Sales Packages</h1>
-            <p class="text-white mb-4">Compare a portfolio, a business website, a redesign or a site with custom features. Choose the closest fit to request a written quote.</p>
-            <a href="#pricing-packages" class="btn btn-glow" title="Choose Your Package">Choose Your Package</a>
-        </div>
-    </section>
-
-    <!-- Pricing Packages -->
-    <section id="pricing-packages" class="section">
-        <div class="container">
-            <h2 class="section-title text-center fade-in">Our Special Pricing Packages</h2>
-            <div class="row d-flex align-items-center justify-content-center mt-4">
-                <!-- Package 1: Basic Portfolio Package -->
-                <div class="col-md-6 col-xl-3 mb-4 d-flex justify-content-center align-items-center">
-                    <div class="card-custom glass-card pricing-card-wrapper">
-                        <img src="https://res.cloudinary.com/dhmzfiur4/image/upload/v1735631207/wellbeing_expression-professional-web-designer-north-wales-bangor_1_ypt3fa.jpg" alt="Basic Portfolio Package for freelancers and artists" class="img-fluid" loading="lazy">
-                        <div class="card-body d-flex flex-column">
-                            <h5>Basic Portfolio Package</h5>
-                            <p>Perfect for freelancers and artists looking to showcase their work.</p>
-                            <div class="price-banner">
-                                <span class="original-price">$300.00</span>
-                                <span class="new-price">$150.00</span>
-                            </div>
-                            <a href="contact.html?package=portfolio#contact-form" class="btn btn-outline-glow mt-3" aria-label="Request a quote for the Basic Portfolio Package">Request a quote</a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Package 2: Standard Business Package -->
-                <div class="col-md-6 col-xl-3 mb-4 d-flex justify-content-center align-items-center">
-                    <div class="card-custom glass-card pricing-card-wrapper">
-                        <img src="https://res.cloudinary.com/dhmzfiur4/image/upload/v1735631205/colettewebb-professional-web-designer-north-wales-bangor_1_ycnni7.jpg" alt="Standard Business Package for small businesses" class="img-fluid" loading="lazy">
-                        <div class="card-body d-flex flex-column">
-                            <h5>Standard Business Package</h5>
-                            <p>Ideal for small businesses needing a professional online presence.</p>
-                            <div class="price-banner">
-                                <span class="original-price">$500.00</span>
-                                <span class="new-price">$250.00</span>
-                            </div>
-                            <a href="contact.html?package=business#contact-form" class="btn btn-outline-glow mt-3" aria-label="Request a quote for the Standard Business Package">Request a quote</a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Package 3: Business Redesign Package -->
-                <div class="col-md-6 col-xl-3 mb-4 d-flex justify-content-center align-items-center">
-                    <div class="card-custom glass-card pricing-card-wrapper">
-                        <img src="https://res.cloudinary.com/dhmzfiur4/image/upload/v1735631206/morrisproperty-web-design-by-web-designer-north-wales-bangor_khajoe.png" alt="Business Redesign Package to revamp existing websites" class="img-fluid" loading="lazy">
-                        <div class="card-body d-flex flex-column">
-                            <h5>Business Redesign Package</h5>
-                            <p>Revamp your existing website for improved aesthetics and functionality.</p>
-                            <div class="price-banner">
-                                <span class="original-price">$380.00</span>
-                                <span class="new-price">$190.00</span>
-                            </div>
-                            <a href="contact.html?package=redesign#contact-form" class="btn btn-outline-glow mt-3" aria-label="Request a quote for the Business Redesign Package">Request a quote</a>
-                        </div>
-                    </div>
-                </div>
-                <!-- Package 4: Dynamic Service Package -->
-                <div class="col-md-6 col-xl-3 mb-4 d-flex justify-content-center align-items-center">
-                    <div class="card-custom glass-card pricing-card-wrapper">
-                        <img src="https://res.cloudinary.com/dhmzfiur4/image/upload/v1735631205/cleandesignuk-web-designer-north-wales-bangor_zk3qtj.jpg" alt="Dynamic Service Package with advanced features" class="img-fluid" loading="lazy">
-                        <div class="card-body d-flex flex-column">
-                            <h5>Dynamic Service Package</h5>
-                            <p>Advanced website solution with dynamic features and integrations.</p>
-                            <div class="price-banner">
-                                <span class="original-price">$1,150.00</span>
-                                <span class="new-price">$675.00</span>
-                            </div>
-                            <a href="contact.html?package=dynamic#contact-form" class="btn btn-outline-glow mt-3" aria-label="Request a quote for the Dynamic Service Package">Request a quote</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <p class="text-center text-success mt-4 fs-5"><strong>Prices are shown in dollars. Ask us to confirm the currency, current price and what is included before you decide.</strong></p>
-        </div>
-    </section>
-
-    <!-- Why Choose Our Sales Packages - Benefit Cards with Images on Top -->
-    <section id="sales-benefits" class="section bg-black text-white">
-        <div class="container">
-            <h2 class="section-title text-center fade-in">Why Choose Our Sales Packages?</h2>
-            <!-- Benefit Cards with Images on Top -->
-            <div class="row justify-content-center mt-4">
-                <!-- Benefit 1: Unmatched Value -->
-                <div class="col-md-6 col-lg-3 mb-4">
-                    <div class="glass-card benefit-card">
-                        <img src="assets/images/dragon-1.jpg" alt="Unmatched Value" class="benefit-image" loading="lazy">
-                        <div class="benefit-content">
-                            <h5>Unmatched Value</h5>
-                            <p>Compare the listed prices and ask about any recurring costs.</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Benefit 2: Comprehensive Solutions -->
-                <div class="col-md-6 col-lg-3 mb-4">
-                    <div class="glass-card benefit-card">
-                        <img src="assets/images/dragon-2.jpg" alt="Comprehensive Solutions" class="benefit-image" loading="lazy">
-                        <div class="benefit-content">
-                            <h5>Comprehensive Solutions</h5>
-                            <p>Ask what design, development and SEO work your quote includes, how many pages and revisions it covers, and whether hosting is extra.</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Benefit 3: Flexible Options -->
-                <div class="col-md-6 col-lg-3 mb-4">
-                    <div class="glass-card benefit-card">
-                        <img src="assets/images/dragon-3.jpg" alt="Flexible Options" class="benefit-image" loading="lazy">
-                        <div class="benefit-content">
-                            <h5>Flexible Options</h5>
-                            <p>Choose the package that best fits your business needs and budget.</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Benefit 4: Expert Support -->
-                <div class="col-md-6 col-lg-3 mb-4">
-                    <div class="glass-card benefit-card">
-                        <img src="assets/images/dragon-4.jpg" alt="Expert Support" class="benefit-image" loading="lazy">
-                        <div class="benefit-content">
-                            <h5>Expert Support</h5>
-                            <p>Dedicated support team to assist you at every step.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Client Testimonials -->
-    <section id="testimonials" class="section testimonials bg-black text-white">
-        <div class="container">
-            <h2 class="section-title text-center fade-in">Client Success Stories</h2>
-            <div class="row justify-content-center mt-4">
-                <!-- Testimonial 1 -->
-                <div class="col-md-6 col-lg-4 mb-4">
-                    <div class="testimonial-card-wrapper">
-                        <div class="testimonial-card glass-card p-4">
-                            <p>"Taking advantage of the sales packages from websitedesignercheap.com was a game-changer for our business. Exceptional quality at an unbeatable price."</p>
-                            <h5>Mark Taylor, Tech Solutions</h5>
-                        </div>
-                    </div>
-                </div>
-                <!-- Testimonial 2 -->
-                <div class="col-md-6 col-lg-4 mb-4">
-                    <div class="testimonial-card-wrapper">
-                        <div class="testimonial-card glass-card p-4">
-                            <p>"The dynamic service package offered by websitedesignercheap.com transformed our online store. Increased sales and improved user experience."</p>
-                            <h5>Lisa Wong, ShopSmart</h5>
-                        </div>
-                    </div>
-                </div>
-                <!-- Add more testimonials as needed -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Call to Action -->
-    <section id="cta-sales" class="section cta">
-        <div class="container">
-            <h2 class="section-title fade-in">Upgrade Your Online Presence Today!</h2>
-            <p>Tell us which package suits your business and ask for an itemised quote.</p>
-            <a href="contact.html" class="btn btn-glow" title="Contact Us Today">Contact Us Today</a>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer bg-black text-white">
-        <div class="container">
-            <div class="social-icons mb-3">
-                <a href="https://www.facebook.com/CleanDesignUK" aria-label="Follow us on Facebook" title="Follow WebsiteDesignerCheap on Facebook"><i class="bi bi-facebook"></i></a>
-                <a href="https://www.youtube.com/@CleanDesignUK" aria-label="Subscribe to our YouTube Channel" title="Subscribe to WebsiteDesignerCheap's YouTube Channel"><i class="bi bi-youtube"></i></a>
-                <a href="http://linkedin.com/in/jesseross001" aria-label="Connect with us on LinkedIn" title="Connect with WebsiteDesignerCheap on LinkedIn"><i class="bi bi-linkedin"></i></a>
-                <a href="https://www.instagram.com/cleandesign_uk" aria-label="Follow us on Instagram" title="Follow WebsiteDesignerCheap on Instagram"><i class="bi bi-instagram"></i></a>
-            </div>
-            <p>CLEAN DESIGN UK NOVA C.I.C. &copy; 2024. Delivering affordable web design and development solutions.</p>
-            <p>
-                <a href="https://cleandesignuk.com/"> Website Design By Clean Design UK partner company </a>
-            </p>
-        </div>
-    </footer>
-
-    <!-- Bootstrap JS and dependencies -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    
-    <!-- Custom JS -->
-    <script src="js/scripts.js"></script>
-
-    <!-- Animation Trigger Script -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const faders = document.querySelectorAll('.fade-in');
-            const sectionTitles = document.querySelectorAll('.section-title');
-            const heroContent = document.querySelector('.fade-in');
-
-            // Intersection Observer Options
-            const appearOptions = {
-                threshold: 0.1,
-                rootMargin: "0px 0px -50px 0px"
-            };
-
-            // Callback for Observer
-            const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
-                entries.forEach(entry => {
-                    if (!entry.isIntersecting) return;
-                    entry.target.classList.add('appear');
-                    appearOnScroll.unobserve(entry.target);
-                });
-            }, appearOptions);
-
-            // Observe fade-in elements
-            faders.forEach(fader => {
-                appearOnScroll.observe(fader);
-            });
-
-            // Observe section titles
-            sectionTitles.forEach(title => {
-                appearOnScroll.observe(title);
-            });
-
-            // Observe hero content
-            if (heroContent) {
-                appearOnScroll.observe(heroContent);
-            }
-        });
-    </script>
-</body>
-</html>
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Website Design Packages &amp; Prices | From $150</title>
+<meta name="description" content="Compare portfolio, redesign, business and custom website packages. Check prices, plan your brief and request an itemised web design quote."><link rel="canonical" href="https://websitedesignercheap.com/sales.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="websitedesignercheap.com"><meta property="og:url" content="https://websitedesignercheap.com/sales.html">
+<meta property="og:title" content="Website Design Packages &amp; Prices | From $150"><meta property="og:description" content="Compare portfolio, redesign, business and custom website packages. Check prices, plan your brief and request an itemised web design quote."><meta property="og:image" content="https://websitedesignercheap.com/assets/woodland.webp">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/DMSans_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="css/studio.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://websitedesignercheap.com/#studio",
+      "name": "websitedesignercheap.com",
+      "url": "https://websitedesignercheap.com/",
+      "email": "cleandesign.uk@gmail.com",
+      "telephone": "+447367292269"
+    },
+    {
+      "@type": "WebPage",
+      "name": "Website Design Packages & Prices | From $150",
+      "url": "https://websitedesignercheap.com/sales.html",
+      "description": "Compare portfolio, redesign, business and custom website packages. Check prices, plan your brief and request an itemised web design quote.",
+      "publisher": {
+        "@id": "https://websitedesignercheap.com/#studio"
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Small business web design",
+      "provider": {
+        "@id": "https://websitedesignercheap.com/#studio"
+      },
+      "url": "https://websitedesignercheap.com/services.html",
+      "serviceType": [
+        "Website design",
+        "Website redesign",
+        "E-commerce",
+        "Search engine optimisation"
+      ]
+    }
+  ]
+}</script>
+<script src="js/studio.js" defer></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="/" aria-label="websitedesignercheap.com home"><img src="icon.svg" width="43" height="36" alt=""><span>WebsiteDesignerCheap<span class="com">.com</span></span></a>
+<nav aria-label="Main navigation" id="site-nav"><a href="/">Home</a><a href="services.html">Services</a><a href="sales.html" aria-current="page">Pricing</a><a href="services.html#process">How it works</a><a href="/#faq">FAQs</a></nav>
+<a href="contact.html" class="btn dark small">Get a free quote<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+<button class="menu" aria-controls="site-nav" aria-expanded="false" aria-label="Menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 16h18"/></svg></button>
+</div></header><main id="main"><section class="wrap intro" id="sales-hero"><p class="eyebrow">Packages &amp; pricing</p><h1>Website <em>packages.</em></h1><p class="lead">Compare prices and choose the closest match. For a mix of services or an online shop, ask for a tailored quote.</p></section><section class="wrap" id="pricing-packages" aria-label="Website packages"><div class="packages"><article class="package" id="portfolio"><span class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3V3Zm11 0h7v7h-7V3ZM3 14h7v7H3v-7Zm11 0h7v7h-7v-7Z"/></svg></span><h3>Basic Portfolio</h3><p>For freelancers, artists and makers who want a place to showcase their best work.</p>
+<div class="cost"><strong>$150</strong> <s aria-label="Previous price $300">$300</s></div><details><summary>What to include in your brief</summary><p>How many images or projects do you want to show? Do you need a gallery or a page for each project?</p></details>
+<a class="line" href="contact.html?package=portfolio#contact-form" aria-label="Get a quote for Basic Portfolio">Get a quote <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></article><article class="package" id="redesign"><span class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11a9 9 0 0 0-15-6L3 8m0-6v6h6M3 13a9 9 0 0 0 15 6l3-3m0 6v-6h-6"/></svg></span><h3>Business Redesign</h3><p>For businesses that want to keep their domain and improve an existing website.</p>
+<div class="cost"><strong>$190</strong> <s aria-label="Previous price $380">$380</s></div><details><summary>What to include in your brief</summary><p>Which pages already bring in enquiries? List the web addresses to preserve and any content that needs moving.</p></details>
+<a class="line" href="contact.html?package=redesign#contact-form" aria-label="Get a quote for Business Redesign">Get a quote <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></article><article class="package" id="business"><span class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V9q0-2 2-2Zm4 0V3h8v4M2 12q10 4 20 0m-10 1v3"/></svg></span><h3>Standard Business</h3><p>For small businesses that need to explain their services and attract new customers.</p>
+<div class="cost"><strong>$250</strong> <s aria-label="Previous price $500">$500</s></div><details><summary>What to include in your brief</summary><p>Which services need their own page? Should people call, send a message or request a quote?</p></details>
+<a class="line" href="contact.html?package=business#contact-form" aria-label="Get a quote for Standard Business">Get a quote <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></article><article class="package" id="dynamic"><span class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h8l-1 8 11-13h-9Z"/></svg></span><h3>Dynamic Service</h3><p>For businesses that need extra functionality or connections to other systems.</p>
+<div class="cost"><strong>$675</strong> <s aria-label="Previous price $1,150">$1,150</s></div><details><summary>What to include in your brief</summary><p>Name the tools that need to connect and describe what should happen after a customer takes action.</p></details>
+<a class="line" href="contact.html?package=dynamic#contact-form" aria-label="Get a quote for Dynamic Service">Get a quote <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></article></div><p class="note">Prices shown in dollars. Please confirm the currency, page count, hosting and ongoing costs with us before you order.</p></section>
+<section class="wrap split band" id="sales-benefits"><div><p class="eyebrow">Choosing a package</p><h2>What shapes<br><em>your quote?</em></h2></div><div class="questions"><details><summary>How do I compare quotes from cheap website designers?</summary><p>Give each designer the same brief. For example, a local tradesperson might need a home page, three service pages, a gallery and an enquiry form. Compare the total first-year cost, including copy, hosting and the domain. Then check the renewal cost for year two.</p></details><details><summary>Portfolio or business website?</summary><p>A portfolio suits photographers, artists and freelancers who want to lead with examples. If you need to explain several services and help customers request an estimate, start with Standard Business.</p></details><details><summary>What if I need to take payments or bookings?</summary><p>Tell us whether you need a link to a booking provider, an embedded calendar or a complete online shop. The level of integration changes the scope. <a href="contact.html?package=shop#contact-form">Ask about selling online</a>.</p></details><details><summary>What should I check before accepting?</summary><p>Ask for a breakdown of the pages, design revisions, copy, images and search optimisation. Confirm who owns the domain and which charges recur for hosting, maintenance and third-party tools.</p></details><details><summary>Can you quote for something different?</summary><p>Yes. Send the essentials first, then list any features you might add later. <a href="contact.html">Request a tailored quote</a>.</p></details></div></section></main><section class="invitation"><div class="wrap"><div><p class="eyebrow">Your project</p><h2>What do you have <em>in mind?</em></h2></div><a href="contact.html" class="btn light">Get a free quote<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div></section><footer><div class="wrap"><div class="foot-top"><a class="brand" href="/" aria-label="websitedesignercheap.com home"><img src="icon.svg" width="43" height="36" alt=""><span>WebsiteDesignerCheap<span class="com">.com</span></span></a>
+<nav aria-label="Footer"><a href="services.html">Services</a><a href="sales.html">Packages &amp; prices</a><a href="contact.html">Contact</a><a href="/#faq">FAQs</a></nav></div>
+<div class="foot-low"><span>© 2026 Clean Design UK Nova C.I.C.</span><a href="mailto:cleandesign.uk@gmail.com">cleandesign.uk@gmail.com</a><a href="tel:+447367292269">+44 7367 292269</a><button type="button" id="settings">Cookie choices</button></div></div></footer>
+<aside id="choices" aria-label="Cookie choices" hidden><div class="wrap"><span>May we use Google Analytics and conversion cookies to see how visitors use this site?</span><div><button id="decline">Decline</button><button id="accept">Allow</button></div></div></aside></body></html>
