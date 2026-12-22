@@ -87,6 +87,10 @@
   };
   const chosen = new URLSearchParams(location.search).get('package');
   if (Object.hasOwn(notes,chosen) && !field.value) field.value = chosen;
+  if (new URLSearchParams(location.search).get('brief') === 'costs' && !one('#message').value) {
+    one('#message').placeholder = 'What do you need? Include your preferred currency and ask for setup, monthly and renewal costs.';
+    one('#hint').textContent = 'For a first-year breakdown, include the pages you need, your preferred currency and whether you already have hosting.';
+  }
   const hint = one('#hint');
   const general = hint.textContent;
   function guidance() { hint.textContent = notes[field.value] || general; }
