@@ -80,10 +80,10 @@
   const notes = {
     portfolio:'How many projects or images would you like to show?',
     business:'Which services and areas should the site cover? How should customers reach you?',
-    redesign:'What is your current website address? Which pages do you want to keep?',
+    redesign:'Which pages do you want to keep? What needs to work better?',
     dynamic:'Which features or tools should connect to your site?',
     shop:'How many products will you sell? How do you want to take payments?',
-    seo:'What is your website address? Which services and areas matter most?'
+    seo:'Which services and areas matter most for your search results?'
   };
   const chosen = new URLSearchParams(location.search).get('package');
   if (Object.hasOwn(notes,chosen) && !field.value) field.value = chosen;
@@ -103,6 +103,19 @@
     if (submit.disabled) return;
     const body = Object.fromEntries(new FormData(form));
     const selected = field.value;
+    const address = (body.current_site || '').trim();
+    if (address) {
+      try {
+        const site = new URL(/^https?:\/\//i.test(address) ? address : 'https://' + address);
+        if (/[\s\\<>]/.test(address) || site.username || site.password ||
+            !/^(?:[a-z0-9-]+\.)+[a-z]{2,}$/i.test(site.hostname)) throw new Error();
+        body.current_site = site.href;
+      } catch {
+        status.textContent = 'Check the website address, for example example.co.uk.';
+        one('#current-site').focus();
+        return;
+      }
+    }
     if (!body.name.trim() || !body.message.trim() || !body.phone.trim()) {
       status.textContent = 'Please check your name, phone number and project details.';
       status.focus();
@@ -121,10 +134,10 @@
       status.textContent = 'Thank you. Your quote request has been sent.';
       form.reset();
       guidance();
-      if (allowed) {
+      if (allowed) try {
         tag('event','generate_lead',{service:selected || 'unspecified'});
         tag('event','conversion',{send_to:'AW-16513767694/53BRCOn52swZEI6ysMI9'});
-      }
+      } catch { /* Measurement is optional. */ }
     } catch {
       status.textContent = 'We couldn’t confirm delivery. Your message is still here. Please try again or email cleandesign.uk@gmail.com.';
     } finally {
